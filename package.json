@@ -25,8 +25,8 @@
   },
   "homepage": "https://github.com/24OI/OI-wiki#readme",
   "dependencies": {
-    "cssnano": "^4.1.10",
-    "gulp": "^4.0.0",
+    "cssnano": "^7.1.2",
+    "gulp": "^5.0.1",
     "gulp-htmlmin": "^5.0.1",
     "gulp-postcss": "^8.0.0",
     "gulp-purifycss": "^0.2.0",
